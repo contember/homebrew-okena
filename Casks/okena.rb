@@ -5,9 +5,9 @@
 cask "okena" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.48.1"
-  sha256 arm:   "8775dc7f54c887eeb29977c1f6f5d079565f1c60aba49a27368df677592347e8",
-         intel: "6a781946a54a7d01a205a5d9c2c0d8de206f866c7b8490f8d10e5e8451c16870"
+  version "0.48.2"
+  sha256 arm:   "1b0fd2fa772cfaf53e5ce2b870212b2a32d358cea966ae99c6a40006e717fb3b",
+         intel: "e2f7560d7af661162925936cf37bb8b0405e4e9e003017431bf1ff4a1db8832b"
 
   url "https://github.com/contember/okena/releases/download/v#{version}/okena-macos-#{arch}.zip"
   name "Okena"
