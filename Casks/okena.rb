@@ -21,9 +21,8 @@ cask "okena" do
 
   app "Okena.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Okena.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Okena.app"]
   end
 
   zap trash: [
